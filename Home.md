@@ -68,4 +68,29 @@ gemini.api.key={GEMINI_KEY}
 # 협업 시 아쉽거나 부족했던 부분들
 
 # 팀원 소개
+## 🧑‍💻 재은 (Leader)
+- **User Management**: 사용자 관리 및 인증/인가 기능 구현
 
+---
+
+## 🏪 태웅 (Member)
+- **Store Management**: CRUD 및 검색 기능
+- **Category Management**: CRUD 및 검색 기능
+
+---
+
+## 📝 경목 (Member)
+- **Review Management**: CRUD 및 검색 기능
+- **Delivery Address Management**: CRUD 및 검색 기능
+
+---
+
+## 💳 대중 (Member)
+- **Order Management**: CRUD 및 검색 기능
+- **Payment API**: 결제 관련 API 구현
+
+---
+
+## 🍽️ 민주 (Member)
+- **Menu Management**: CRUD 및 검색 기능
+- **AI API 활용**: 소개글 추천 로직 구현
