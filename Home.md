@@ -27,6 +27,7 @@ Blue House 배달 서비스는 코드의 가독성과 유지보수성을 높이�
 | DevOps - dev |  채우기  |
 
 # 프로젝트 실행 방법
+<details>
 ## 1. 필수 환경 설정
 
 ### 1.1 필수 설치 프로그램
@@ -86,7 +87,7 @@ CREATE DATABASE mydb;
 ## 3. API 테스트 방법
 
 - **Swagger UI** 제공: `http://localhost:8080/swagger-ui.html`
-
+</details>
 
 
 # 설계 산출물
