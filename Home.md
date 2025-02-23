@@ -39,23 +39,20 @@ SPRING_DATASOURCE_USERNAME={DB_USERNAME}
 SPRING_DATASOURCE_PASSWORD={DB_PASSWORD}
 SPRING_JPA_DATABASE_PLATFORM=org.hibernate.dialect.PostgreSQLDialect
 
-# 'openssl rand -base64 64' 로 wsl prompt에서 생성
 JWT_SECRET_KEY={JWT_SECRET_KEY}
 
-# 'openssl rand -base64 32' 로 wsl prompt에서 생성
 ADMIN_TOKEN={ADMIN_TOKEN}
 
 # Gemini
 gemini.api.url={GEMINI_URL}
 gemini.api.key={GEMINI_KEY}
-
 ```
 
 # 설계 산출물
-- 테이블 설계서
-- ERD
-- API 명세서
-- 인프라 설계서
+- [테이블 명세서](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [ERD](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [API 명세](https://github.com/Blue-Housee/Delivery-Backend/wiki/API-%EC%84%A4%EA%B3%84%EB%8F%84)
+- [인프라 설계도](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84)
 
 # 개발 산출물
 
