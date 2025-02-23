@@ -69,7 +69,7 @@ gemini.api.key={GEMINI_KEY}
 
 # 팀원 소개
 ## 🧑‍💻 재은 (Leader)
-- **User Management**: 사용자 관리 및 인증/인가 기능 구현, 사용자 CRUD 및 검색 기능
+- **User Management**: 사용자 관리 및 인증/인가 기능 구현 (CRUD 및 검색)
 
 ---
 
