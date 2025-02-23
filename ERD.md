@@ -1,5 +1,7 @@
-https://dbdiagram.io/d/67ac35f2263d6cf9a0daa393
+https://dbdiagram.io/d/67ac35f2263d6cf9a0daa393 (예전것)
+
+https://dbdiagram.io/d/Copy-of-Untitled-Diagram-67bab883263d6cf9a01ee072
+
+![image](https://github.com/user-attachments/assets/ba88ccba-76e3-4d9b-8c66-39e15526c3ee)
 
 
-
-![erd](https://github.com/user-attachments/assets/7edd7c35-c9f4-4fa7-8869-ea2995922e97)
