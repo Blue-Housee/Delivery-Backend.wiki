@@ -15,17 +15,22 @@
 
   * PATH : /api/users/signUp
   
-  * REQUEST : {
-”username”: “testName”,
-”email”: “test@example.com”,
-”password”: “xxx”,
-”role” : “CUSTOMER”
+  * REQUEST : 
+{
+    "username" : "test19",
+    "email" : "test19@email.com",
+    "password" : "12345678",
+    "role" : "CUSTOMER",
+    "adminToken": "AcwNIiPfouAQU0TgGRw"
 }
 
   * RESPOSNE : 201 Created
 {
-"message": "회원가입이 완료되었습니다.",
-"userId": 1
+    "status": 201,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "userId": 1
+    }
 }
 
   * JWT : ❌ 
@@ -39,21 +44,26 @@
 
   * PATH : /api/users/signIn
   
-  * REQUEST : {
-"email": "[test@example.com](mailto:test@example.com)",
-"password": "securePassword123"
+  * REQUEST : 
+{
+    "username": "test19",
+    "password": "12345678"
 }
 
   * RESPOSNE : 200 OK
 {
-"accessToken": "jwt.token.string",
+    "status": 200,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "token": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0MTkiLCJhdXRoIjoiQ1VTVE9NRVIiLCJleHAiOjE3NDAyODU3ODUsImlhdCI6MTc0MDI4MjE4NX0.--F-HXAU-LmvcGRVCXpXlgM4JB28"
+    }
 }
 
   * JWT : ❌ 
 
   * ROLE : NOT LOGIN USER
 
-- 마이페이지 조회
+- User 단건 조회
   
   * HTTP : GET
 
@@ -62,37 +72,50 @@
   * REQUEST : ❌ 
   * RESPOSNE : 200 OK
 {
-"userId": 1,
-"username": "testUser",
-"email": "[test@example.com](mailto:test@example.com)"
+    "status": 200,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "userId": 1,
+        "username": "test1",
+        "email": "test1@email.com"
+    }
 }
 
   * JWT : ⭕ 
 
-  * ROLE : ALL USER
+  * ROLE : CUSTOMER(본인), MASTER, MANAGER
 
 
-- 마이페이지 수정
+- User 수정
   
   * HTTP : PATCH
 
   * PATH : /api/users/{id}
   
-  * REQUEST : {
-"username": "updatedUser",
-”password”: “1234”
+  * REQUEST : 
+{
+    "username": "test1",
+    "email": "test1111@email.com",
+    "newPassword": "test1234",
+    "originPassword": "12345678"
 }
 
   * RESPOSNE : 200 OK
 {
-"message": "사용자 정보가 수정되었습니다.”
+    "status": 200,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "userId": 1,
+        "username": "test1",
+        "email": "test1111@email.com"
+    }
 }
 
   * JWT : ⭕ 
 
-  * ROLE : ALL USER
+  * ROLE : CUSTOMER(본인), MASTER, MANAGER
 
-- 회원 탈퇴
+- User 삭제
   
   * HTTP : DELETE
 
@@ -102,14 +125,18 @@
 
   * RESPOSNE : 200 OK
 {
-"message": "회원 탈퇴가 완료되었습니다.",
+    "status": 200,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "userId": 1
+    }
 }
 
   * JWT : ⭕ 
 
-  * ROLE : ALL USER
+  * ROLE : CUSTOMER(본인), MASTER
 
-- 회원 리스트 조회
+- User 리스트 조회
   
   * HTTP : GET
 
@@ -117,30 +144,30 @@
   
   * REQUEST : ❌ 
 
+  * PARAMETER : page(페이지 번호, default:1), size(페이지 크기, default: 10), orderby(정렬 조건, default: createAt), sort(정렬 방식, default: DESC)
+
   * RESPOSNE : 200 OK
 {
-"totalUsers": 100,
-"currentPage": 1,
-"totalPages": 10,
-"users": [
-{
-"userId": 1,
-"username": "john_doe",
-"email": "[john@example.com](mailto:john@example.com)",
-"is_deleted": false
-},
-{
-"userId": 2,
-"username": "jane_doe",
-"email": "[jane@example.com](mailto:jane@example.com)",
-"is_deleted": false
+    "status": 200,
+    "message": "요청이 성공적으로 처리되었습니다.",
+    "data": {
+        "page": 1,
+        "size": 10,
+        "total": 2,
+        "users": [
+            {
+                "userId": 19,
+                "username": "test19",
+                "email": "test19@email.com",
+                "role": "CUSTOMER",
+                "deleted": false
+            }
+       ]
+    }
 }
-]
-}
-
   * JWT : ⭕ 
   
-  * ROLE : MASTER
+  * ROLE : MANAGER, MASTER
 
 </details> 
 
