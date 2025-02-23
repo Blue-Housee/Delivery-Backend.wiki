@@ -288,6 +288,35 @@
 
   * ROLE : ALL USERS
 
+- 메뉴 검색
+  
+  * HTTP : GET
+
+  * PATH : /api/menus/search?storeId=&keyword=
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 200 OK
+{
+"page": 1,
+"size": 10,
+"total": 50,
+"menus": [
+{
+"id": "uuid",
+"name": "제육볶음",
+"description": "매콤하고 감칠맛 나는 제육볶음",
+"price": 11000,
+"category": "Korean",
+"status": "AVAILABLE"
+}
+]
+}
+
+  * JWT : ⭕
+
+  * ROLE : ALL USERS
+
 </details> 
 
 <details> 
@@ -955,7 +984,6 @@
 
 
 
------------
 <details> 
 <summary>Gemini</summary>
 
