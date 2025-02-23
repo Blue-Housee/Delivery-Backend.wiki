@@ -953,6 +953,132 @@
   * ROLE : MASTER
 </details> 
 
+
+
+-----------
+<details> 
+<summary>Gemini</summary>
+
+- gemini 응답 생성
+  
+  * HTTP : POST
+
+  * PATH : /api/gemini/ai-suggestion
+  
+  * REQUEST : {
+"requestText": "우리 가게는 광화문에 있는 한식 전문점입니다. 된장찌개를 판매할건데, 메뉴명과 메뉴설명을 추천해주세요.",
+"storeId": "UUID"
+}
+  * RESPOSNE : 201 Created
+{
+”id”: UUID,
+”requestText”: “된장찌개 메뉴명과 메뉴설명을 추천해줘”,
+”responseText”: “광화문된장찌개, 왕궁의향기를 담은 특제 된찌”,
+”storeId”: UUID,
+”createdAt”: “2025-02-11T15:00:00Z”,
+”createdBy”: “ownerUser”
+}
+
+  * JWT : ⭕ 
+  
+  * ROLE : Owner, Master
+
+- gemini 응답 개별 조회
+  
+  * HTTP : GET
+
+  * PATH : /api/gemini/ai-suggestion/{geminiId}
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 200 OK
+{
+"categories": [
+{
+"id": "uuid",
+"requestText": "된장찌개 메뉴명과 메뉴설명을 추천해줘",
+”responseText”: “광화문된장찌개, 왕궁의향기를 담은 특제 된찌”
+"storeId": UUID,
+”createdAt”: “2025-02-11T15:00:00Z” 
+}]}
+  * JWT : ⭕ 
+
+  * ROLE : MASTER
+
+
+- gemini 응답 삭제
+  
+  * HTTP : DELETE
+
+  * PATH : /api/gemini/ai-suggestion/{geminiId}
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 204 No Content
+{
+"message": "ai 추천 응답이 삭제(숨김 처리)되었습니다.",
+"deleted_at": "2025-02-12T15:00:00Z"
+}
+
+  * JWT : ⭕
+
+  * ROLE : MASTER
+
+- gemini 응답 전체 목록 조회
+  
+  * HTTP : GET
+
+  * PATH : /api/gemini/ai-suggestion
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 200 OK
+{
+"categories": [
+{
+"id": "uuid",
+"requestText": "된장찌개 메뉴명과 메뉴설명을 추천해줘",
+”responseText”: “광화문된장찌개, 왕궁의향기를 담은 특제 된찌”
+"storeId": UUID,
+”createdAt”: “2025-02-11T15:00:00Z” 
+},
+{
+"id": "uuid",
+"requestText": "김치찌개 메뉴명과 메뉴설명을 추천해줘",
+”responseText”: “광화문김치찌개, 왕궁의향기를 담은 특제 김찌”
+"storeId": UUID,
+”createdAt”: “2025-02-11T15:00:00Z” 
+}
+]
+}
+  * JWT : ⭕
+
+  * ROLE : MASTER
+
+- gemini 응답 검색
+  
+  * HTTP : GET
+
+  * PATH : /api/gemini/ai-suggestion/search?storeId=&keyword=
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 200 OK
+{
+"categories": [
+{
+"id": "uuid",
+"requestText": "된장찌개 메뉴명과 메뉴설명을 추천해줘",
+”responseText”: “광화문된장찌개, 왕궁의향기를 담은 특제 된찌”
+"storeId": UUID,
+”createdAt”: “2025-02-11T15:00:00Z” 
+}]}
+
+  * JWT : ⭕
+
+  * ROLE : MASTER
+</details> 
+
 ***
 이 문서는 API 호출의 형태만 보여줄 뿐 별도의 기능은 존재하지 않습니다.
 참고용으로 사용하시면 됩니다.
