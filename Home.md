@@ -27,7 +27,18 @@ Blue House 배달 서비스는 코드의 가독성과 유지보수성을 높이�
 | DevOps - dev |  채우기  |
 
 # 프로젝트 실행 방법
-- Local 환경에서 필요한 .env 양식
+## 1. 필수 환경 설정
+
+### 1.1 필수 설치 프로그램
+
+- **JDK 17** 이상
+- **PostgreSQL 15** 이상
+- **Gradle** (프로젝트 내 포함)
+- **IntelliJ IDEA**
+### 1.2 환경 변수 설정
+
+`.env.properties` 파일을 프로젝트 루트 디렉토리에 생성한 후, 아래 정보를 입력합니다.
+
 ```
 SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/{DB_NAME}
 SPRING_DATASOURCE_USERNAME={DB_USERNAME}
@@ -42,6 +53,41 @@ ADMIN_TOKEN={ADMIN_TOKEN}
 gemini.api.url={GEMINI_URL}
 gemini.api.key={GEMINI_KEY}
 ```
+
+(해당 설정은 `application.properties`에서 로드됩니다.)
+
+## 2. 프로젝트 빌드 및 실행
+
+### 2.1 Git 저장소 클론
+
+```sh
+git clone https://github.com/Blue-Housee/Delivery-Backend.git
+cd Delivery-Backend
+```
+
+### 2.2 데이터베이스 설정
+
+PostgreSQL에서 새로운 데이터베이스를 생성합니다.
+
+```sql
+CREATE DATABASE mydb;
+```
+
+### 2.3 프로젝트 실행
+
+터미널에서 아래 명령어를 실행합니다.
+
+```sh
+./gradlew bootRun   # Gradle 사용 시
+```
+
+**( `docker-compose` 설정이 필요할 수도 있으므로, 관련 내용은 이후 추가될 수 있습니다.)**
+
+## 3. API 테스트 방법
+
+- **Swagger UI** 제공: `http://localhost:8080/swagger-ui.html`
+
+
 
 # 설계 산출물
 - [테이블 명세서](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
