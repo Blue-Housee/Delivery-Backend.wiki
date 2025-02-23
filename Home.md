@@ -56,6 +56,8 @@ gemini.api.key={GEMINI_KEY}
 - [ERD](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [API 명세](https://github.com/Blue-Housee/Delivery-Backend/wiki/API-%EC%84%A4%EA%B3%84%EB%8F%84)
 - [인프라 설계도](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84)
+- [Convention](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [GitHub Project URL](https://github.com/Blue-Housee/Delivery-Backend)
 
 # 개발 산출물
 
