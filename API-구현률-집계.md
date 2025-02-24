@@ -1,5 +1,5 @@
 # 설계된 API 수
-## 도메인별 수 wiki문서(swagger)=> wiki 문서 수정 후 재반영 필요!
+## 도메인별 :wiki문서(swagger)=> wiki 문서 수정 후 재반영 필요!
 - User : 6(6)
 - Menu : 6(6)
 - Payment : 1(1)
