@@ -111,7 +111,7 @@ CREATE DATABASE mydb;
   - [공통 관심 사항 #3 : 인가코드 최적화](https://github.com/Blue-Housee/Delivery-Backend/wiki/Spring-Security-%EC%9D%B8%EA%B0%80-%EC%BD%94%EB%93%9C-%EC%B5%9C%EC%A0%81%ED%99%94:-@PreAuthorize-vs.-AOP-%EC%BB%A4%EC%8A%A4%ED%85%80-%EA%B5%AC%ED%98%84)
 - 테스트 코드
   - [작성된 전체 테스트 코드 수](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%A7%91%EA%B3%84)
-  - [계층별 테스트 코드 작성 전략] (https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%A0%84%EB%9E%B5)
+  - [계층별 테스트 코드 작성 전략](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%A0%84%EB%9E%B5)
 
 - [설계 대비 API 구현률](https://github.com/Blue-Housee/Delivery-Backend/wiki/API-%EA%B5%AC%ED%98%84%EB%A5%A0-%EC%A7%91%EA%B3%84)
 
