@@ -708,7 +708,7 @@
   
   * HTTP : PATCH
 
-  * PATH : /api/adress/{id}
+  * PATH : /api/address/{id}
 
   * REQUEST : {
 ”address” : “대전 서구 갈마동”
