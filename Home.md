@@ -108,6 +108,7 @@ CREATE DATABASE mydb;
 - 공통 관심 사항
   - [공통 관심 사항 #1 : Entity 관련 코드 컨벤션 정립](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC-%EC%82%AC%ED%95%AD-%231-:-Entity-%EA%B4%80%EB%A0%A8-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EB%A6%BD)
   - [공통 관심 사항 #2 : 일관된 응답 반환을 위한 공통 응답 객체 정의](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EC%9D%BC%EA%B4%80%EB%90%9C-%EC%9D%91%EB%8B%B5-%EB%B0%98%ED%99%98%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%B5%ED%86%B5-%EC%9D%91%EB%8B%B5-%EA%B0%9D%EC%B2%B4-%EC%A0%95%EC%9D%98)
+  - [공통 관심 사항 #3 : 인가코드 최적화](https://github.com/Blue-Housee/Delivery-Backend/wiki/Spring-Security-%EC%9D%B8%EA%B0%80-%EC%BD%94%EB%93%9C-%EC%B5%9C%EC%A0%81%ED%99%94:-@PreAuthorize-vs.-AOP-%EC%BB%A4%EC%8A%A4%ED%85%80-%EA%B5%AC%ED%98%84)
 - 테스트 코드
   - 전체 작성된 테스트 코드 수
   - 계층별 테스트 코드 작성 전략
