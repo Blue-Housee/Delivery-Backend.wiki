@@ -816,7 +816,7 @@
   
   * HTTP : DELETE
 
-  * PATH : /api/menu/{menuId}
+  * PATH : api/reviews/{reviewId}
 
   * REQUEST : ❌ 
 
