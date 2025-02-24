@@ -105,7 +105,7 @@ CREATE DATABASE mydb;
 - 트러블 슈팅
   - [트러블 슈팅 #1 : Test Code 통합 오류 해결](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%231-:-Test-Code-%ED%86%B5%ED%95%A9-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0)
   - [트러블 슈팅 #2 : EC2 Blue-Green Deployment 무중단 배포 문제 해결 사례](https://github.com/Blue-Housee/Delivery-Backend/wiki/EC2-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
-  - [트러블 슈팅 #3 : 삭제된 유저의 로그인 및 활동 차단[(https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:-%EC%82%AD%EC%A0%9C%EB%90%9C-%EC%9C%A0%EC%A0%80%EC%9D%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%99%9C%EB%8F%99-%EC%B0%A8%EB%8B%A8)
+  - [트러블 슈팅 #3 : 삭제된 유저의 로그인 및 활동 차단](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:-%EC%82%AD%EC%A0%9C%EB%90%9C-%EC%9C%A0%EC%A0%80%EC%9D%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%99%9C%EB%8F%99-%EC%B0%A8%EB%8B%A8)
   - [트러블 슈팅 #4 : 상위 권한자의 정보 수정 차단](https://github.com/Blue-Housee/Delivery-Backend/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:--%EC%83%81%EC%9C%84-%EA%B6%8C%ED%95%9C%EC%9E%90%EC%9D%98-%EC%A0%95%EB%B3%B4-%EB%B3%80%EA%B2%BD-%EC%B0%A8%EB%8B%A8)
 - 공통 관심 사항
   - [공통 관심 사항 #1 : Entity 관련 코드 컨벤션 정립](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC-%EC%82%AC%ED%95%AD-%231-:-Entity-%EA%B4%80%EB%A0%A8-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EB%A6%BD)
