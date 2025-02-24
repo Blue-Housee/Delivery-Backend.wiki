@@ -263,7 +263,7 @@
   
   * HTTP : GET
 
-  * PATH : /api/menus?storeId=uuid&category=한식&page=1&size=10
+  * PATH : /api/menus?storeId=uuid&page=1&size=10
 
   * REQUEST : ❌ 
 
