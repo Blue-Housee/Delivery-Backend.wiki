@@ -349,7 +349,7 @@
   
   * HTTP : POST
 
-  * PATH : /api/stores/{id}
+  * PATH : /api/stores/
   
   * REQUEST : {
 "ownerId": 1,
@@ -663,13 +663,13 @@
 </details> 
 
 <details>
-<summary>P_delivery_adrress</summary>
+<summary>delivery_address</summary>
 
 - 배송지 생성
   
   * HTTP : POST
 
-  * PATH : /api/adress
+  * PATH : /api/address
   
   * REQUEST : {
 ”id” : “1”,
@@ -689,7 +689,7 @@
   
   * HTTP : GET
 
-  * PATH : /api/adrress/{id}
+  * PATH : /api/address/{id}
 
   * REQUEST : ❌ 
 
