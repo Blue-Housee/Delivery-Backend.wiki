@@ -2,17 +2,17 @@
 1) 공통 필드 분리하기 (BaseEntity)
 2) 생성자 선언 방식의 Best Practice는?
 
-## 1) 공통 필드 분리 (BaseEntity)
+# 1) 공통 필드 분리 (BaseEntity)
 
-### 문제점
+## 문제점
 프로젝트의 모든 테이블에 생성일, 생성 아이디, 수정일, 수정 아이디, 삭제일, 삭제 아이디가 포함됨.
 
 이러한 공통 필드를 각 Entity에 중복해서 작성하면 유지보수성이 떨어지고, 코드가 장황해지는 문제가 발생함.
 
-### 해결 방법
+## 해결 방법
 공통 필드를 별도의 BaseEntity 클래스로 분리하여 모든 엔티티에서 상속받아 사용할 수 있도록 개선.
 
-### BaseEntity 코드
+## BaseEntity 코드
 
 ```
 @Getter
@@ -55,7 +55,7 @@ public abstract class BaseEntity {
 
 - 이를 통해 모든 엔티티에서 공통 필드를 일관되게 관리할 수 있도록 개선.
 
-### 적용 예시
+## 적용 예시
 ```
 @Entity
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
@@ -74,7 +74,7 @@ public class DeliveryAddress extends BaseEntity {
     private User user;
 }
 ```
-### 정리
+## 정리
 
 ✅ 공통 필드를 BaseEntity로 분리하여 중복 코드 없이 활용 가능하도록 개선.
 
@@ -83,9 +83,9 @@ public class DeliveryAddress extends BaseEntity {
 ✅ BaseEntity를 extends하여 각 엔티티에서 재사용 가능하도록 구현.
 
 
-## 2) 생성자 선언 방식 통일
+# 2) 생성자 선언 방식 통일
 
-### 문제점
+## 문제점
 
 JPA 엔티티의 생성자는 다음과 같은 방식으로 선언 가능:
 
@@ -97,8 +97,8 @@ JPA 엔티티의 생성자는 다음과 같은 방식으로 선언 가능:
 
 각 방식마다 장단점이 있으며, 무분별하게 사용하면 유지보수성이 저하될 가능성이 있음.
 
-### 장/단점 비교
-#### 1. 쓰지 말아야 하는 방식
+## 장/단점 비교
+### 1. 쓰지 말아야 하는 방식
 > @AllArgsConstructor
 
 ❌ 쓰지 말아야 하는 이유
@@ -111,7 +111,7 @@ JPA 엔티티의 생성자는 다음과 같은 방식으로 선언 가능:
 
 - JPA와 관계없는 클래스라면 사용할 수 있음
 
-#### 2. 가장 좋은 방식
+### 2. 가장 좋은 방식
 > private 생성자 메소드 선언 & 정적 팩토리 메소드 활용 
 
 ```
@@ -176,5 +176,14 @@ User user = User.builder()
 
 ❌ 엔티티에서 사용하기 조심해야 하는 이유
 
-- @Builder를 사용하면 모든 필드에 대한 setter 같은 효과를 가짐 -> 불변성이 깨질 위험이 있음.
-- 엔티티의 필드 값을 임의로 변경할 수 있어서 예기치 않은 동작을 유발할 수 있음. (@Builder는 @Entity 보다는 DTO나 서비스 계층에서 사용하는 것이 더 적절함)
+- @Builder는 모든 필드에 대한 setter와 유사한 효과를 가지므로 불변성이 깨질 위험이 있음.
+- 엔티티 필드를 임의로 변경할 가능성이 생겨, 예기치 않은 동작을 유발할 수 있음.
+➡ Entity 보다는 DTO나 서비스 계층에서 사용하는 것이 더 적절함.
+
+## 최종 정리
+
+📌 공통 필드를 BaseEntity로 분리하여 엔티티에서 중복 코드 없이 관리.
+
+📌 엔티티 생성 방식은 정적 팩토리 메서드를 기본 원칙으로 하되, 필요에 따라 @Builder를 활용.
+
+📌 JPA 엔티티에서 @AllArgsConstructor 사용을 지양하고, @Builder도 신중하게 사용할 것.
