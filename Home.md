@@ -102,6 +102,20 @@ CREATE DATABASE mydb;
 - [GitHub Project URL](https://github.com/Blue-Housee/Delivery-Backend)
 
 # 개발 산출물
+- 트러블 슈팅
+  - 트러블 슈팅 #1 : Test Code 통합 오류 해결
+
+- 공통 관심 사항
+  - 공통 관심 사항 #1 : Entity 관련 코드 컨벤션 정립
+
+- 테스트 코드
+  - 전체 작성된 테스트 코드 수
+  - 계층별 테스트 코드 작성 전략
+
+- 설계 대비 API 구현률
+
+- 개발 측면에서 우리 조가 잘한 것들
+
 
 # 시스템을 발전 시키기 위해 더 해본다면?
 
