@@ -704,6 +704,28 @@
 
   * ROLE : CUSTOMOER
 
+- 배송지 전체 조회
+  
+  * HTTP : GET
+
+  * PATH : /api/address
+
+  * REQUEST : ❌ 
+
+  * RESPOSNE : 200 OK
+ {
+ ”id” : “1”,
+ ”address” : “대전 갈마동”,
+ ”request” : “맛있게 해주세요 ^^”,
+ ”id” : “2”,
+ ”address” : “대전 갈마동”,
+ ”request” : “맛있게 해주세요 ^^”
+ }
+
+  * JWT : ⭕ 
+
+  * ROLE : CUSTOMOER
+
 - 배송지 수정
   
   * HTTP : PATCH
