@@ -24,7 +24,7 @@ Blue House 배달 서비스는 코드의 가독성과 유지보수성을 높이�
 | Framework | Spring Boot 3.4.2 |
 | Repository | PostgreSQL 17.2, H2 In-memeory |
 | Build Tool | Gradle 8.8 |
-| DevOps - dev |  채우기  |
+| DevOps - dev |  Docker, Docker-compose, GitHub Actions, AWS EC2, NGINX |
 
 # 프로젝트 실행 방법
 
