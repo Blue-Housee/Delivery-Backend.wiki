@@ -4,6 +4,6 @@ https://dbdiagram.io/d/Copy-of-Untitled-Diagram-67bab883263d6cf9a01ee072 (이전
 
 https://dbdiagram.io/d/delivery-erd-67bbc46c263d6cf9a02c1c89
 
-![delivery erd](https://github.com/user-attachments/assets/8040fb18-28ca-4334-a6a5-41dc67fc4261)
+![image](https://github.com/user-attachments/assets/4179123b-61ef-4fa0-b654-d14b579bc48a)
 
 
