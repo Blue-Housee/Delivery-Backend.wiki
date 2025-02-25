@@ -152,4 +152,4 @@ CREATE DATABASE mydb;
 
 ## 🍽️ 민주 (Member)
 - **Menu Management**: CRUD 및 검색 기능
-- **AI API 활용**: 소개글 추천 로직 구현
+- **AI API 활용**: 메뉴명과 설명 추천 로직 구현
