@@ -141,7 +141,8 @@ CREATE DATABASE mydb;
 
 # 팀원 소개
 ## 🧑‍💻 재은 (Leader)
-- **User Management**: 사용자 관리 및 인증/인가 기능 구현 (CRUD 및 검색)
+- **인증/인가**
+- **User Management**: CRUD 및 검색 기능
 
 ---
 
