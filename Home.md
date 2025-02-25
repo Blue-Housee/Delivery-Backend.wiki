@@ -118,7 +118,7 @@ CREATE DATABASE mydb;
 
 - [설계 대비 API 구현률](https://github.com/Blue-Housee/Delivery-Backend/wiki/API-%EA%B5%AC%ED%98%84%EB%A5%A0-%EC%A7%91%EA%B3%84)
 
-- 개발 측면에서 우리 조가 잘한 것들
+- [개발 측면에서 우리 조가 잘한 것들](https://github.com/Blue-Housee/Delivery-Backend/wiki/%EA%B0%9C%EB%B0%9C-%EC%B8%A1%EB%A9%B4%EC%97%90%EC%84%9C-%EC%9A%B0%EB%A6%AC-%EC%A1%B0%EA%B0%80-%EC%9E%98%ED%95%9C-%EC%A0%90)
 
 
 # 시스템을 발전 시키기 위해 더 해본다면?
