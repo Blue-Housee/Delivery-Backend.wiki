@@ -96,6 +96,8 @@ AWS 환경에서의 무중단 배포를 보다 효율적으로 관리하기 위�
     sudo docker-compose -f "$DOCKER_COMPOSE_FILE" pull || { ERR_MSG='Failed to pull docker image'; exit 1; }
     sudo docker-compose -f "$DOCKER_COMPOSE_FILE" up -d || { ERR_MSG='Failed to start docker image'; exit 1; }
 
+    # 현재 진행한 방법은 이곳에서 컨테이너 종료 메소드를 추가함!
+    
     # 컨테이너 안정적 실행을 위해 대기
     sleep 10
 
